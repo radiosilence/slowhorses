@@ -2,7 +2,7 @@
 
 Unofficial browser games for the Apple TV+ series *Slow Horses*: a Top Trumps-style card game and two personality quizzes.
 
-https://radiosilence.github.io/slowhorses/
+https://slowhorses.radiosilence.dev/
 
 Content is safe up to the end of season 5, which finished airing in October 2025. Season 6 began airing on 16 September 2026 and is excluded until it has finished.
 
