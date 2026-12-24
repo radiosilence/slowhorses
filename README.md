@@ -1,3 +1,5 @@
+<img alt="" src="site/shared/icon.svg" width="96">
+
 # Slow Horses fan files
 
 Unofficial browser games for the Apple TV+ series *Slow Horses*: a Top Trumps-style card game and two personality quizzes.
